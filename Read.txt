@@ -1,0 +1,1 @@
+请自行下载LLVIP数据集放入datasets，更改data.yaml文件，更改训练参数大小地址即可训练
